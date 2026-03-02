@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Assistant Services & Chatbot Plugins | Boost Your Business</title>
+  <meta name="description" content="Unlock productivity and customer engagement with advanced AI assistant services and chatbot plugins. Fast, reliable, and tailored for your business.">
+  <meta name="keywords" content="AI assistant, chatbot plugins, business automation, customer support, AI services">
+  <meta name="author" content="Agent Zero AI Solutions">
+  <!-- Open Graph -->
+  <meta property="og:title" content="AI Assistant Services & Chatbot Plugins">
+  <meta property="og:description" content="Unlock productivity and customer engagement with advanced AI assistant services and chatbot plugins. Fast, reliable, and tailored for your business.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="http://localhost:8000/">
+  <meta property="og:image" content="http://localhost:8000/og-image.png">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI Assistant Services & Chatbot Plugins">
+  <meta name="twitter:description" content="Unlock productivity and customer engagement with advanced AI assistant services and chatbot plugins.">
+  <meta name="twitter:image" content="http://localhost:8000/og-image.png">
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Agent Zero AI Solutions",
+    "url": "http://localhost:8000/",
+    "logo": "http://localhost:8000/logo.png",
+    "sameAs": [
+      "https://twitter.com/agentzeroai",
+      "https://linkedin.com/company/agentzeroai"
+    ],
+    "contactPoint": [{
+      "@type": "ContactPoint",
+      "telephone": "+1-800-555-0199",
+      "contactType": "Customer Support"
+    }],
+    "description": "Unlock productivity and customer engagement with advanced AI assistant services and chatbot plugins."
+  }
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <h1>Supercharge Your Business with AI Assistants</h1>
+      <p class="subheadline">AI-powered chatbots and assistants to automate, engage, and grow your business 24/7.</p>
+      <a href="#contact" class="cta-btn">Get Started</a>
+    </div>
+  </header>
+  <main>
+    <section class="features">
+      <h2>Why Choose Our AI Solutions?</h2>
+      <div class="features-grid">
+        <div class="feature">
+          <h3>24/7 Customer Support</h3>
+          <p>Never miss a customer query. Our AI assistants handle support around the clock.</p>
+        </div>
+        <div class="feature">
+          <h3>Easy Integration</h3>
+          <p>Plug-and-play chatbot plugins for your website, CRM, or messaging apps.</p>
+        </div>
+        <div class="feature">
+          <h3>Customizable & Scalable</h3>
+          <p>Tailor AI workflows to your business needs and scale as you grow.</p>
+        </div>
+        <div class="feature">
+          <h3>Data Security</h3>
+          <p>Enterprise-grade security and privacy for all your conversations and data.</p>
+        </div>
+      </div>
+    </section>
+    <section class="testimonials">
+      <h2>Trusted by Leading Businesses</h2>
+      <div class="logos">
+        <img src="logo1.png" alt="Client 1" />
+        <img src="logo2.png" alt="Client 2" />
+        <img src="logo3.png" alt="Client 3" />
+        <img src="logo4.png" alt="Client 4" />
+      </div>
+      <div class="testimonial-cards">
+        <blockquote>
+          <p>“Our customer satisfaction soared after integrating Agent Zero’s AI chatbots. Highly recommended!”</p>
+          <footer>— Jane Smith, CEO, TechNova</footer>
+        </blockquote>
+        <blockquote>
+          <p>“The setup was seamless and the support team is fantastic. Our sales team loves the AI assistant!”</p>
+          <footer>— Mark Lee, Head of Sales, FinEdge</footer>
+        </blockquote>
+      </div>
+    </section>
+    <section class="pricing">
+      <h2>Flexible Pricing Plans</h2>
+      <div class="pricing-tiers">
+        <div class="plan">
+          <h3>Starter</h3>
+          <p class="price">$29/mo</p>
+          <ul>
+            <li>1 AI Assistant</li>
+            <li>Email Support</li>
+            <li>Basic Analytics</li>
+          </ul>
+          <a href="#contact" class="plan-btn">Choose Starter</a>
+        </div>
+        <div class="plan popular">
+          <h3>Pro</h3>
+          <p class="price">$79/mo</p>
+          <ul>
+            <li>Up to 5 AI Assistants</li>
+            <li>Priority Support</li>
+            <li>Advanced Analytics</li>
+            <li>Integrations</li>
+          </ul>
+          <a href="#contact" class="plan-btn">Choose Pro</a>
+        </div>
+        <div class="plan">
+          <h3>Enterprise</h3>
+          <p class="price">Custom</p>
+          <ul>
+            <li>Unlimited Assistants</li>
+            <li>Dedicated Manager</li>
+            <li>Custom Integrations</li>
+            <li>SLAs & Compliance</li>
+          </ul>
+          <a href="#contact" class="plan-btn">Contact Us</a>
+        </div>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <h2>Contact Us</h2>
+      <form id="contact-form" autocomplete="off">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+        <button type="submit">Send Message</button>
+        <div id="form-message" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Agent Zero AI Solutions. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
+
+document.addEventListener('DOMContentLoaded', function() {
+  const form = document.getElementById('contact-form');
+  const msg = document.getElementById('form-message');
+  if (form) {
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      msg.textContent = 'Thank you for reaching out! We will get back to you soon.';
+      form.reset();
+    });
+  }
+});
+
+
+:root {
+  --primary: #2b6cb0;
+  --secondary: #f7fafc;
+  --accent: #38b2ac;
+  --text: #222;
+  --bg: #fff;
+  --border: #e2e8f0;
+  --radius: 8px;
+  --shadow: 0 2px 8px rgba(44,62,80,0.08);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: var(--secondary);
+  color: var(--text);
+  line-height: 1.6;
+}
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+header.hero {
+  background: linear-gradient(90deg, var(--primary) 60%, var(--accent) 100%);
+  color: #fff;
+  padding: 4rem 0 3rem 0;
+  text-align: center;
+}
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+.subheadline {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+}
+.cta-btn {
+  background: #fff;
+  color: var(--primary);
+  padding: 0.75rem 2rem;
+  border-radius: var(--radius);
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: var(--shadow);
+  transition: background 0.2s, color 0.2s;
+}
+.cta-btn:hover, .plan-btn:hover {
+  background: var(--accent);
+  color: #fff;
+}
+.features {
+  background: var(--bg);
+  padding: 3rem 0;
+}
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+.feature {
+  background: var(--secondary);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.5rem;
+}
+.testimonials {
+  background: var(--secondary);
+  padding: 3rem 0;
+  text-align: center;
+}
+.logos {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+.logos img {
+  height: 40px;
+  width: auto;
+  filter: grayscale(1) contrast(1.2);
+  opacity: 0.8;
+}
+.testimonial-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: center;
+}
+blockquote {
+  background: var(--bg);
+  border-left: 4px solid var(--primary);
+  padding: 1rem 1.5rem;
+  border-radius: var(--radius);
+  max-width: 500px;
+  margin: 0 auto;
+  font-style: italic;
+}
+.pricing {
+  background: var(--bg);
+  padding: 3rem 0;
+  text-align: center;
+}
+.pricing-tiers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+.plan {
+  background: var(--secondary);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 2rem 1.5rem;
+  min-width: 220px;
+  flex: 1 1 220px;
+  max-width: 300px;
+  border: 2px solid transparent;
+  transition: border 0.2s;
+}
+.plan.popular {
+  border: 2px solid var(--primary);
+  position: relative;
+}
+.plan .price {
+  font-size: 2rem;
+  color: var(--primary);
+  margin: 1rem 0;
+}
+.plan-btn {
+  display: inline-block;
+  margin-top: 1rem;
+  background: var(--primary);
+  color: #fff;
+  padding: 0.5rem 1.5rem;
+  border-radius: var(--radius);
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.2s, color 0.2s;
+}
+.contact {
+  background: var(--secondary);
+  padding: 3rem 0;
+}
+#contact-form {
+  max-width: 400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+#contact-form label {
+  font-weight: 500;
+}
+#contact-form input, #contact-form textarea {
+  padding: 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 1rem;
+  font-family: inherit;
+}
+#contact-form button {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 0.75rem;
+  border-radius: var(--radius);
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+#contact-form button:focus, .cta-btn:focus, .plan-btn:focus {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+#form-message {
+  min-height: 1.5em;
+  color: var(--primary);
+  font-weight: 500;
+  margin-top: 0.5rem;
+}
+footer {
+  background: var(--primary);
+  color: #fff;
+  text-align: center;
+  padding: 1.25rem 0;
+  margin-top: 2rem;
+}
+@media (max-width: 800px) {
+  .pricing-tiers {
+    flex-direction: column;
+    align-items: center;
+  }
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+}
